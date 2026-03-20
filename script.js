@@ -10,3 +10,6 @@ function displayInput() {
 }
 //Maybe make a mini microsoft Word app with this as your next personal project
 //also use this to check input fields for type. eg. if the input requires a number, restrict the entry of NAN inputs
+function reportPaste() {
+  console.log("You cannot paste in this field"); //turns out a paste event handler can coexist with another event handler on the same element without returning an error or the need to make one into an event listener.
+}
