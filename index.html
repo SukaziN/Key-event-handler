@@ -7,8 +7,20 @@
   </head>
   <body>
     <div id="output"></div>
-    <input type="text" id="name" name="name" placeholder="First name" />
-    <input type="text" id="surname" name="surname" placeholder="Last name" />
+    <input
+      type="text"
+      id="name"
+      name="name"
+      placeholder="First name"
+      onkeypress="logInput()"
+    />
+    <input
+      type="text"
+      id="surname"
+      name="surname"
+      placeholder="Last name"
+      onkeyup="displayInput()"
+    />
   </body>
   <script src="script.js"></script>
 </html>
